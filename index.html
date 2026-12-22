@@ -1,0 +1,481 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhshina Shereen | AI & Data Science</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #0b1120;
+    color: white;
+}
+
+/* NAVIGATION */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #111c32;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #0b1120, #172554);
+}
+
+.hero h1 {
+    font-size: clamp(35px, 6vw, 55px);
+    margin-bottom: 15px;
+}
+
+.hero span {
+    color: #38bdf8;
+}
+
+.hero p {
+    color: #cbd5e1;
+    font-size: 18px;
+    max-width: 650px;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: #38bdf8;
+    color: #0b1120;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: white;
+}
+
+/* COMMON SECTIONS */
+
+section {
+    padding: 75px 10%;
+}
+
+.heading {
+    text-align: center;
+    color: #38bdf8;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.about {
+    text-align: center;
+    max-width: 850px;
+    margin: auto;
+    line-height: 1.9;
+    color: #cbd5e1;
+}
+
+/* CARDS */
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: #172338;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #263750;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #38bdf8;
+}
+
+.card h3 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #cbd5e1;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+/* SKILLS */
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.skill {
+    background: #172338;
+    border: 1px solid #38bdf8;
+    color: #38bdf8;
+    padding: 12px 22px;
+    border-radius: 25px;
+}
+
+/* CONTACT */
+
+.contact {
+    text-align: center;
+    line-height: 2.2;
+    color: #cbd5e1;
+}
+
+.contact a {
+    color: #38bdf8;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+footer {
+    text-align: center;
+    background: #111c32;
+    padding: 22px;
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+/* MOBILE */
+
+@media(max-width: 700px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+    <div class="logo">Muhshina.</div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HOME -->
+
+<div class="hero" id="home">
+
+    <h1>Hi, I'm <span>Muhshina Shereen</span></h1>
+
+    <p>
+        Artificial Intelligence & Data Science Student
+        <br>
+        Exploring Technology, Innovation and Intelligent Solutions.
+    </p>
+
+    <a href="#about" class="btn">Explore My Portfolio</a>
+
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <h2 class="heading">About Me</h2>
+
+    <p class="about">
+        I am Muhshina Shereen, a B.Tech Artificial Intelligence
+        and Data Science student at KPR Institute of Engineering
+        and Technology.
+
+        I have an interest in programming, Artificial Intelligence,
+        Data Science and emerging technologies.
+
+        I enjoy participating in hackathons, technical workshops
+        and learning new skills.
+
+        My career goal is to become an AI Engineer and develop
+        practical, innovative and data-driven solutions.
+    </p>
+
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+    <h2 class="heading">Education</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>B.Tech – AI & Data Science</h3>
+            <p>
+                KPR Institute of Engineering and Technology
+                <br>
+                2026 – 2030
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Higher Secondary – Class XII</h3>
+            <p>
+                Nirmala Matha Convent Matric Higher Secondary School,
+                Vellalore, Coimbatore.
+                <br>
+                448/500? 
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>SSLC – Class X</h3>
+            <p>
+                Nirmala Matha Convent Matric Higher Secondary School,
+                Vellalore, Coimbatore.
+                <br>
+                465/500
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+    <h2 class="heading">Technical Skills</h2>
+
+    <div class="skills">
+        <div class="skill">C Programming</div>
+        <div class="skill">Python</div>
+        <div class="skill">MATLAB</div>
+        <div class="skill">Artificial Intelligence</div>
+        <div class="skill">Machine Learning</div>
+        <div class="skill">Data Science</div>
+        <div class="skill">Problem Solving</div>
+        <div class="skill">Communication</div>
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+    <h2 class="heading">My Projects & Events</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>AI-Powered Email Threat Detection</h3>
+            <p>
+                Smart India Hackathon 2026 project focused on
+                identifying potentially dangerous emails and
+                supporting email threat detection.
+                <br><br>
+                Team TECHNO | Team ID: FC-021
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>FUSION 2026</h3>
+            <p>
+                Participated in a 24-hour hardware hackathon
+                at KPR IET under the theme Smart Home and
+                Consumer Electronics.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>COMPUTE 50</h3>
+            <p>
+                Participated in the Golden Jubilee National
+                Level Hackathon at PSG College of Technology,
+                Coimbatore.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CERTIFICATIONS -->
+
+<section id="certifications">
+
+    <h2 class="heading">Certifications & Workshops</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>MATLAB Onramp</h3>
+            <p>MathWorks Training Services</p>
+        </div>
+
+        <div class="card">
+            <h3>Gemini Certified Student – K12</h3>
+            <p>Google for Education</p>
+        </div>
+
+        <div class="card">
+            <h3>Hands-Only CPR Awareness</h3>
+            <p>American Heart Association</p>
+        </div>
+
+        <div class="card">
+            <h3>UI/UX Design with Figma & AI</h3>
+            <p>SriSHTi 2K26 – PSG College of Technology</p>
+        </div>
+
+        <div class="card">
+            <h3>Building Your Own AI Assistant</h3>
+            <p>SriSHTi 2K26 – PSG College of Technology</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ACHIEVEMENTS -->
+
+<section id="achievements">
+
+    <h2 class="heading">Achievements & Activities</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>Hackathons</h3>
+            <p>
+                Smart India Hackathon 2026,
+                FUSION 2026 and COMPUTE 50.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Creative Activities</h3>
+            <p>
+                Interested in Dance, Drawing,
+                Art and Craft.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <h2 class="heading">Get In Touch</h2>
+
+    <div class="contact">
+
+        <p>
+            Email:
+            <a href="mailto:muhshinashereen11@gmail.com">
+                muhshinashereen11@gmail.com
+            </a>
+        </p>
+
+        <p>Mobile: 9840811716</p>
+
+        <p>
+            GitHub:
+            <a href="https://github.com/muhshinashereen117"
+               target="_blank">
+                Visit My GitHub
+            </a>
+        </p>
+
+        <p>
+            LinkedIn:
+            <a href="https://www.linkedin.com/in/muhshina-shereen-0465a2432/"
+               target="_blank">
+                Visit My LinkedIn
+            </a>
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Muhshina Shereen | Personal Portfolio</p>
+    <p>Designed with passion for Technology.</p>
+</footer>
+
+</body>
+</html>
